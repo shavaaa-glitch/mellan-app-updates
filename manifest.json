@@ -1,20 +1,18 @@
-
 {
   "student": {
     "versionCode": 12,
     "versionName": "1.6.3",
-    "apkUrl": "",
-    "sha256": "",
+    "apkUrl": "https://github.com/shavaaa-glitch/mellan-app-updates/releases/download/v1.6.4/mellan_tutoring_androidide-debug.3.apk",
+    "sha256": "62adf89a6a82a495945130901eaeba2860961783094437b36a96caba5fe1328a",
     "mandatory": false,
     "releaseNotes": "Mellan Student updates"
   },
   "admin": {
     "versionCode": 6,
     "versionName": "1.7.3",
-    "apkUrl": "",
-    "sha256": "",
+    "apkUrl": "https://github.com/shavaaa-glitch/mellan-app-updates/releases/download/v1.6.4/mellan_tutoring_androidide_admin-debug.6.apk",
+    "sha256": "169a515b8964dd1165e07aa0a8493a12b2f7da3148888b4c302f3aeb66998f84",
     "mandatory": false,
     "releaseNotes": "Mellan Admin updates"
   }
 }
-
