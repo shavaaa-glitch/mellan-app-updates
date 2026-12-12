@@ -5,7 +5,7 @@
     "apkUrl": "https://github.com/shavaaa-glitch/mellan-app-updates/releases/download/v1.6.4/mellan_tutoring_androidide-debug.3.apk",
     "sha256": "62adf89a6a82a495945130901eaeba2860961783094437b36a96caba5fe1328a",
     "mandatory": false,
-    "releaseNotes": "Mellan Student updates"
+    "releaseNotes": "TEST: Mellan Student updater successfully reached the GitHub manifest."
   },
   "admin": {
     "versionCode": 6,
